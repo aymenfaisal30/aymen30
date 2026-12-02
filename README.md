@@ -9,6 +9,5 @@
 - SQL
 - OOP
 
-## 📫 03125248462
 - Email: aymenfaisal30@gmail.com
   
